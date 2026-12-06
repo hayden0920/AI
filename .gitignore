@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Virtual environments (gigabytes of OS-specific binaries)
+.venv/
+venv/
+
+# API keys & cloud credentials (Gemini, AWS, Hugging Face)
+.env
+.env.local
+
+# Datasets, local models & training checkpoints
+data/
+checkpoints/
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.bin
+*.onnx
+
+# Notebook & Python caches
+.ipynb_checkpoints/
+__pycache__/
